@@ -43,14 +43,14 @@ def exercise_1():
 
     # Ingreso del conjunto A
     dibujar(" CONJUNTO A:")
-    elementos_a = read_set_elements("  ║ Ingrese los elementos: ")
+    elementos_a = read_set_elements("   Ingrese los elementos: ")
     conjunto_a = convertir_a_conjunto(elementos_a)
 
     dibujar("")
 
     # Ingreso del conjunto B
     dibujar(" CONJUNTO B:")
-    elementos_b = read_set_elements("  ║ Ingrese los elementos: ")
+    elementos_b = read_set_elements("   Ingrese los elementos: ")
     conjunto_b = convertir_a_conjunto(elementos_b)
 
     # Guardar para el ejercicio 3
@@ -176,14 +176,14 @@ def exercise_4():
 
     # Ingreso del conjunto C
     dibujar(" CONJUNTO C:")
-    elementos_c = read_set_elements("  ║ Ingrese los elementos: ")
+    elementos_c = read_set_elements("   Ingrese los elementos: ")
     conjunto_c = convertir_a_conjunto(elementos_c)
 
     dibujar("")
 
     # Ingreso del conjunto D
     dibujar(" CONJUNTO D:")
-    elementos_d = read_set_elements("  ║ Ingrese los elementos: ")
+    elementos_d = read_set_elements("   Ingrese los elementos: ")
     conjunto_d = convertir_a_conjunto(elementos_d)
 
     dibujar("")

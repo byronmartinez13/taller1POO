@@ -64,7 +64,7 @@ def exercise_2():
     dibujar("   (Ejemplo: 2,3,4 → resultado 24)")
     dibujar("")
     
-    numeros = read_numbers_list("║ Ingrese los números: ")
+    numeros = read_numbers_list(" Ingrese los números: ")
     
     if len(numeros) == 3:
         dibujar("")
@@ -113,7 +113,7 @@ def exercise_3():
     }
     
     dibujar("")
-    dibujar("=" * 40)
+    dibujar("=" * 63)
     dibujar(" DICCIONARIOS ORIGINALES:")
     dibujar(f"  • Diccionario 1: {dic1}")
     dibujar(f"  • Diccionario 2: {dic2}")

@@ -3,7 +3,7 @@ Block 10 - Dictionaries.
  1. Usuario ingresa nombre, edad y ciudad con validaciones.
  2. Mostrar el diccionario creado en el ejercicio 1.
  3. Demostrar referencia vs copia en diccionarios.
- 4. 🎯 PRÁCTICA IA: Usuario ingresa profesión, salario y país.
+ 4.  PRÁCTICA IA: Usuario ingresa profesión, salario y país.
 """
 
 from core.screen import dibujar, WIDTH
@@ -171,9 +171,6 @@ def exercise_4():
     dibujar("DICCIONARIO DE TRABAJO CREADO:")
     dibujar("")
     dibujar(f"  {trabajo}")
-    dibujar("")
-    dibujar(" Acceso a elementos:")
-    dibujar(f"  • trabajo.get('profesion') = {trabajo.get('profesion')}")
 
 
 # ==================== FUNCIÓN PRINCIPAL ====================
@@ -184,7 +181,7 @@ def run_exercise(option):
         "1": exercise_1,
         "2": exercise_2,
         "3": exercise_3,
-        "4": exercise_4,  # 🎯 Práctica IA
+        "4": exercise_4,
     }
 
     selected_exercise = exercises.get(option)

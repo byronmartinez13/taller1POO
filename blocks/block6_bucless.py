@@ -17,7 +17,7 @@ def exercise_1():
     counter = 1
 
     while counter <= 10:
-        dibujar(counter)
+        dibujar(str(counter).center(WIDTH -2))
 
         counter += 1
 
@@ -60,13 +60,6 @@ def exercise_3():
 
 
 def run_exercise(option):
-    """
-    Ejecuta el ejercicio seleccionado.
-
-    Args:
-        option (str): Opción seleccionada.
-    """
-
     exercises = {"1": exercise_1, "2": exercise_2, "3": exercise_3}
 
     selected_exercise = exercises.get(option)

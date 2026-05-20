@@ -3,7 +3,7 @@ Block 13 - Decorators.
 1. Crea un decorador que imprima "Iniciando..." antes de ejecutar la función.
 2. Crea un decorador que verifique que el argumento sea positivo antes de calcular su cuadrado.
 3. Analiza: @log def suma(a,b). ¿Qué imprime suma(2,3)?
-4. 🎯 PRÁCTICA IA: Similar al ejercicio 2 con validación de número positivo.
+4.  PRÁCTICA IA: Similar al ejercicio 2 con validación de número positivo.
 """
 
 from core.screen import dibujar, WIDTH
@@ -56,7 +56,7 @@ def exercise_2():
     dibujar("  • Si el número es negativo o cero, muestra un error")
     dibujar("")
 
-    numero = read_positive_number("║ Ingrese un número positivo: ")
+    numero = read_positive_number(" Ingrese un número positivo: ")
 
     dibujar("")
     resultado = calculate_square(numero)

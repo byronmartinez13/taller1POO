@@ -22,22 +22,22 @@ def exercise_1():
 def exercise_2():
     coordinates = {"x": 10, "y": 20}
 
-    with open("taller 1/data/coordinates.json", "w", encoding="utf-8") as file:
+    with open("data/coordinates.json", "w", encoding="utf-8") as file:
         json.dump(coordinates, file, indent=4)
 
-    with open("taller 1/data/coordinates.json", "r", encoding="utf-8") as file:
+    with open("data/coordinates.json", "r", encoding="utf-8") as file:
         loaded_data = json.load(file)
 
     dibujar(f"{loaded_data}")
 
 
 def exercise_3():
-    users = [{"name": "Carlos", "age": 22}, {"name": "Ana", "age": 25}]
+    users = [{"name": "Byron", "age": 24}, {"name": "Melissa", "age": 26}]
 
-    with open("taller 1/data/users.json", "w", encoding="utf-8") as file:
+    with open("data/users.json", "w", encoding="utf-8") as file:
         json.dump(users, file, indent=4)
 
-    with open("taller 1/data/users.json", "r", encoding="utf-8") as file:
+    with open("data/users.json", "r", encoding="utf-8") as file:
         data = json.load(file)
 
     for user in data:
@@ -53,7 +53,8 @@ def exercise_4():
 
 
 def run_exercise(option):
-    exercises = {"1": exercise_1, "2": exercise_2, "3": exercise_3, "4": exercise_4}
+    exercises = {"1": exercise_1, "2": exercise_2,
+                 "3": exercise_3, "4": exercise_4}
 
     selected_exercise = exercises.get(option)
 

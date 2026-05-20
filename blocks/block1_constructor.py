@@ -8,7 +8,7 @@ Block 1 - Constructor __init__.
 from models.product import Product
 from models.student import Student
 from core.screen import dibujar, cinput, WIDTH
-from utils.input_helper import read_float
+from utils.input_helper import read_float, read_code, read_name, read_resp
 
 
 def exercise_1():
@@ -45,7 +45,7 @@ def exercise_1():
     dibujar(" Crear un producto nuevo:")
     dibujar("")
 
-    codigo = cinput("   Ingrese el código: ")
+    codigo = read_code("   Ingrese el código: ")
     nombre = cinput("   Ingrese el nombre: ")
     precio = read_float("   Ingrese el precio: ")
 
@@ -88,8 +88,8 @@ def exercise_2():
     dibujar(" Crear un estudiante nuevo:")
     dibujar("")
 
-    nombre = cinput("   Ingrese el nombre del estudiante: ")
-    respuesta = cinput("   ¿Desea ingresar notas? (s/n): ")
+    nombre = read_name("   Ingrese el nombre del estudiante: ")
+    respuesta = read_resp("   ¿Desea ingresar notas? (s/n): ")
 
     if respuesta.lower() == "s":
         notas_str = cinput(

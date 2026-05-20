@@ -1,7 +1,7 @@
 [
     {
-        "nombre": "sopa instantanea",
-        "precio": 3.0,
-        "categoria": "víveres"
+        "nombre": "Cama",
+        "precio": 500.0,
+        "categoria": "Hogar"
     }
 ]

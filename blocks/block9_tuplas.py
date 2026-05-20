@@ -9,10 +9,6 @@ from core.screen import dibujar, cinput, WIDTH
 from utils.input_helper import read_elements_list, read_numbers_list, read_coordinate
 
 
-
-
-
-
 # ==================== EJERCICIO 1 ====================
 
 def exercise_1():
@@ -104,36 +100,23 @@ def exercise_3():
     while True:
         dibujar(f" Coordenada {contador}:")
 
-        # Leer entrada del usuario
-        entrada = cinput("   Ingrese x,y: ")
+        # Ahora esto ya viene validado o lanza el error automáticamente
+        entrada = read_coordinate("   Ingrese x,y: ")
 
-        # Salir si está vacío
-        if entrada.strip() == "":
-            if len(coordenadas) == 0:
-                dibujar("")
-                dibujar(" No se ingresaron coordenadas.")
+        # Si el usuario solo dio Enter, salimos
+        if entrada == "":
+            if not coordenadas:
+                dibujar("\n No se ingresaron coordenadas.")
             break
 
-        # Validar formato x,y
-        try:
-            partes = entrada.split(",")
-            if len(partes) != 2:
-                raise ValueError(
-                    "Debe ingresar dos valores separados por coma")
+        # Como ya pasó por validate_xy, sabemos que esto NO va a fallar
+        partes = entrada.split(",")
+        x = float(partes[0].strip())
+        y = float(partes[1].strip())
 
-            x = float(partes[0].strip())
-            y = float(partes[1].strip())
-
-            coordenadas.append((x, y))
-            dibujar(f"   Coordenada ({x}, {y}) agregada")
-            contador += 1
-
-        except ValueError as e:
-            if "could not convert" in str(e) or "float" in str(e):
-                dibujar("   Error: Solo se permiten números")
-            else:
-                dibujar(f"   Error: {e}")
-
+        coordenadas.append((x, y))
+        dibujar(f"   Coordenada ({x}, {y}) agregada")
+        contador += 1
         dibujar("")
 
     # Mostrar todas las coordenadas

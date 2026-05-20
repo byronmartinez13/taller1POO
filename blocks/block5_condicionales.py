@@ -69,7 +69,7 @@ def exercise_3():
     dibujar("")
 
     username = cinput(" Ingrese el usuario: ")
-    password = cinput("║ Ingrese la contraseña: ")
+    password = cinput(" Ingrese la contraseña: ")
     dibujar("")
 
     if username == "admin" and password == "123":
@@ -80,12 +80,6 @@ def exercise_3():
 
 
 def run_exercise(option):
-    """
-    Ejecuta el ejercicio seleccionado.
-
-    Args:
-        option (str): Opción seleccionada.
-    """
     exercises = {
         "1": exercise_1,
         "2": exercise_2,
